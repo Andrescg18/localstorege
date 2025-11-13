@@ -1,0 +1,267 @@
+/* 🔹 ESTRUCTURA GENERAL */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(-45deg, #2a5383, #505050, #202020, #2a5383);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* 🔹 ENCABEZADO */
+
+header {
+    background-color: #123966;
+    color: white;
+    padding: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+    box-shadow: 0 5px 20px rgba(0, 204, 255, 0.3);
+    text-align: center;
+}
+
+
+/* 🔹 CONTENEDOR PRINCIPAL */
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 10px;
+}
+
+
+/* 🔹 TARJETA PRINCIPAL DEL FORMULARIO */
+
+.card {
+    background: #f8f9fa;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    width: 350px;
+    text-align: center;
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #123966;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+
+/* 🔹 GRUPOS DE ENTRADA */
+
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-weight: bold;
+    color: #123966;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 2px solid #3183a8;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #1c99af;
+    box-shadow: 0 0 8px rgba(28, 153, 175, 0.4);
+}
+
+
+/* 🔹 MENSAJES DE ERROR */
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+    display: block;
+}
+
+input.error-border {
+    border-color: red;
+    box-shadow: 0 0 6px rgba(255, 0, 0, 0.4);
+}
+
+
+/* 🔹 BOTONES */
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+button {
+    background-color: #1d496d;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #1c99af;
+    transform: scale(1.05);
+}
+
+
+/* 🔹 LISTA DE USUARIOS (cuando se usa <ul><li>) */
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    width: 100%;
+}
+
+li {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+li button {
+    background-color: #dc3545;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+li button:hover {
+    background-color: #b02a37;
+}
+
+
+/* 🔹 TARJETAS DE USUARIOS GUARDADOS */
+
+#contenedorDatos {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+}
+
+.tarjeta-datos {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    max-width: 350px;
+    margin: 0 auto 15px auto;
+    font-family: 'Poppins', sans-serif;
+    transition: transform 0.3s;
+}
+
+.tarjeta-datos:hover {
+    transform: scale(1.02);
+}
+
+.tarjeta-datos h3 {
+    margin-bottom: 10px;
+    color: #0a3d62;
+    text-align: center;
+}
+
+.tarjeta-datos p {
+    margin: 5px 0;
+    font-size: 1em;
+    color: #333;
+}
+
+
+/* 🔹 BOTÓN ELIMINAR EN TARJETA */
+
+.btn-eliminar {
+    background-color: #dc3545;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto 0;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-eliminar:hover {
+    background-color: #b02a37;
+}
+
+
+/* 🔹 PIE DE PÁGINA */
+
+footer {
+    background-color: #434343;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 18px;
+}

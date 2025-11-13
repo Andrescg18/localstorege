@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Portal de Usuario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Mini Portal de Usuario</h1>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Registro de Usuario</h2>
+
+            <form id="userForm" novalidate>
+                <div class="input-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" placeholder="Ingresa tu nombre">
+                    <span class="error" id="errorNombre"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="usuario@correo.com">
+                    <span class="error" id="errorEmail"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="edad">Edad:</label>
+                    <input type="number" id="edad" placeholder="Ej: 25">
+                    <span class="error" id="errorEdad"></span>
+                </div>
+
+                <div class="button-group">
+                    <button type="button" id="guardar">Guardar</button>
+                    <button type="button" id="verDatos">Ver Datos</button>
+                    <button type="reset" id="limpiar">Limpiar</button>
+                    <button type="button" id="borrar">Borrar</button>
+                </div>
+            </form>
+
+
+            <div id="contenedorDatos"></div>
+        </div>
+    </main>
+
+    <footer>
+        Todos los derechos reservados - Diseño por ANDXS Corporation
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
